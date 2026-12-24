@@ -4,7 +4,7 @@
 
 OpenWrt package for [netbird](https://github.com/netbirdio/netbird)
 
-Adapted to work with openwrt 25.12.5
+Adapted to work with openwrt 25.12.7
 
 ## Usage
 
